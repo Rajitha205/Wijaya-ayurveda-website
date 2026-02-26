@@ -1,0 +1,22 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Precision Symmetrical Lotus Logo -->
+  <g id="lotus-flower">
+    <!-- Center Petal (Gold Centerpiece) -->
+    <path d="M50 15C53.5 35 53.5 55 50 82C46.5 55 46.5 35 50 15Z" fill="#B8860B"/>
+    
+    <!-- First Layer Lateral Petals (Deep Emerald Green) -->
+    <path d="M47 18C35 25 28 45 32 75C42 62 47 55 47 18Z" fill="#064E3B"/>
+    <path d="M53 18C65 25 72 45 68 75C58 62 53 55 53 18Z" fill="#064E3B"/>
+    
+    <!-- Second Layer Lateral Petals (Gold) -->
+    <path d="M42 35C25 42 18 60 25 85C38 75 42 65 42 35Z" fill="#B8860B"/>
+    <path d="M58 35C75 42 82 60 75 85C62 75 58 65 58 35Z" fill="#B8860B"/>
+
+    <!-- Third Layer Bottom Petals (Deep Emerald Green) -->
+    <path d="M35 58C15 65 10 82 20 95C35 88 40 80 35 58Z" fill="#064E3B"/>
+    <path d="M65 58C85 65 90 82 80 95C65 88 60 80 65 58Z" fill="#064E3B"/>
+    
+    <!-- Bottom Connector (Gold) -->
+    <path d="M45 82C48 85 52 85 55 82C55 88 45 88 45 82Z" fill="#B8860B"/>
+  </g>
+</svg>
