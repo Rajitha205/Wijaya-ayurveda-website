@@ -33,6 +33,7 @@ Wijaya Ayurveda is a modern, professional, and nature-inspired web application f
 
 ---
 
-Designed for Natural Healing. © 2023 Wijaya Ayurveda.
+Designed for Natural Healing. © 2026 Wijaya Ayurveda.
 
 Link to Access - wijaya-ayurveda-website.vercel.app
+
